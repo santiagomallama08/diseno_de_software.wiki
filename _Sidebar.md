@@ -1,0 +1,1 @@
+![herencia direccion](https://github.com/santiagomallama08/diseno_de_software/blob/master/class-diagram%20(4).jpeg)
